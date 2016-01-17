@@ -31,6 +31,7 @@ get started.
 * [Conjunctions](https://github.com/SnareChops/SQiggL/wiki/Conjunctions)
 * [Variables](https://github.com/SnareChops/SQiggL/wiki/Variables)
 * [Modifiers](https://github.com/SnareChops/SQiggL/wiki/Modifiers)
+* [Configuration](https://github.com/SnareChops/SQiggL/wiki/Configuration)
 
 ## Plugins
 

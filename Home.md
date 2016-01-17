@@ -25,9 +25,22 @@ get started.
 
 ## Features
 
-* [Commands]
-* [Replacements]
-* [Expressions]
-* [Conjunctions]
-* [Variables]
-* [Modifiers]
+* [Commands](https://github.com/SnareChops/SQiggL/wiki/Commands)
+* [Replacements](https://github.com/SnareChops/SQiggL/wiki/Replacements)
+* [Expressions](https://github.com/SnareChops/SQiggL/wiki/Expressions)
+* [Conjunctions](https://github.com/SnareChops/SQiggL/wiki/Conjunctions)
+* [Variables](https://github.com/SnareChops/SQiggL/wiki/Variables)
+* [Modifiers](https://github.com/SnareChops/SQiggL/wiki/Modifiers)
+
+## Plugins
+
+* [Using Plugins](https://github.com/SnareChops/SQiggL/wiki/Using-Plugins)
+* [Plugin Guide](https://github.com/SnareChops/SQiggL/wiki/Plugin-Guide)
+
+## Errors
+
+* [Error Help](https://github.com/SnareChops/SQiggL/wiki/Error-Help)
+
+## Contibuting
+
+* [Contribution Guide](https://github.com/SnareChops/SQiggL/wiki/Contribution-Guide)
